@@ -3,9 +3,9 @@
 ### 🚀 Welcome to my very first GitHub repository!
 
 
-Welcome to **Chenura's First Repo** — the beginning of my journey into the world of programming, Software engineering -- kesara
+Welcome to **Chenura's First Repo** — the beginning of my journey into the world of programming, Software engineering -- thidas
 
-Welcome to **Chenura's First Repo** — the beginning of my journey into the world of programming, software development, robotic and open-source. -- thidas
+Welcome to **Chenura's First Repo** — the beginning of my journey into the world of programming, software development, robotic and open-source. -- kesara
 
 
 This repository is where my coding journey starts. I'm here to learn, experiment, make mistakes, solve problems, and most importantly, keep improving every day.
