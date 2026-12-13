@@ -62,7 +62,7 @@ Thanks for stopping by! ❤️
 
 <div align="center">
 
-### ⭐ A small beginning. A big journey ahead.
+
 
 **Made with ❤️ by Chenura Oshada**
 
