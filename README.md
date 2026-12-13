@@ -1,4 +1,4 @@
-# 👋 Hey there! I'm Chenura Oshada
+# 👋 Hey there! I'm Chenura Oshada sir
 
 ### 🚀 Welcome to my very first GitHub repository!
 
