@@ -1,4 +1,4 @@
-# 👋 Hey there! I'm Chenura Oshada sir
+# 👋 Hey there! I'm Chenura Oshada sir  OUR PYTHON CLASS SIR
 
 ### 🚀 Welcome to my very first GitHub repository!
 
